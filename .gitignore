@@ -36,3 +36,10 @@ context\ files/
 # Dataset generation script (helper, not deliverable)
 # =============================================
 data/generate_dataset.py
+
+# =============================================
+# Personal project report — local only, not for the public repo
+# =============================================
+AnubhavAnand_ProjectReport.docx
+*.docx
+*.pdf
